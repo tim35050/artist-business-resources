@@ -1,6 +1,6 @@
 # Artist Business Resources
 
-A curated list of tools and resources for independent artists selling their work online — from presentation and mockups to printing, framing, marketing, and shipping.
+> A curated list of tools and resources for independent artists selling their work online — from presentation and mockups to printing, framing, marketing, and shipping.
 
 ## Contents
 
@@ -19,11 +19,11 @@ A curated list of tools and resources for independent artists selling their work
 ## Mockups & Presentation
 
 * [Bello](https://bello.art/) - Art mockups for artists, designers, and print shops.
-* [Placeit](https://placeit.net/) - Mockups, logos, videos, and design templates.
-* [Smartmockups](https://smartmockups.com/) - Online mockup generator for products, apparel, packaging, and devices.
-* [Mockup World](https://www.mockupworld.co/) - Free Photoshop mockups for branding, print, packaging, and devices.
-* [LS Graphics](https://www.ls.graphics/free-mockups) - High-quality free and premium mockups for designers.
-* [Artboard Studio](https://artboard.studio/) - Online scene creator and mockup tool for visual presentations.
+* [Etsy](https://www.etsy.com/search?q=art%20mockups) - Art mockups for sale, search 'art mockups'.
+* [Smartist](https://smartist.app/) - Mobile app for creating art mockups.
+* [Canvy](https://canvy.com/) - Art mockup platform for artists.
+* [Frameit](https://www.frameitapp.net/) - Art and frame mockup platform.
+* [Placeit](https://placeit.net/) - All-purpose mockup platform.
 
 ## Portfolio Websites
 
