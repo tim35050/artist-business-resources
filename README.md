@@ -96,6 +96,7 @@
 * [Later](https://later.com/) - Social media scheduling and planning.
 * [Buffer](https://buffer.com/) - Social media scheduling and analytics.
 * [Metricool](https://metricool.com/) - Social media planning, analytics, and reporting.
+* [Sofia](https://www.sofia-post.com/en) - Draft social captions from photos and schedule posts via WhatsApp.
 * [Mailchimp](https://mailchimp.com/) - Email marketing and newsletters.
 * [Kit](https://kit.com/) - Email marketing platform for creators.
 * [Linktree](https://linktr.ee/) - Link-in-bio page for social profiles.
